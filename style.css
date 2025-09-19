@@ -1,0 +1,138 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: white;
+  background: #111 url("images/image1-2.png") no-repeat center/cover;
+  background-image: url(image\ 1-2.png);
+}
+
+/* Шапка */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: rgba(0, 0, 0, 0.7); /* полупрозрачный фон */
+}
+
+.logo {
+  height: 40px;
+}
+
+.play-btn {
+  background: #2fa8ff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  margin-left: 20px;
+}
+
+.players {
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.lang {
+  padding: 5px;
+  border-radius: 4px;
+}
+
+/* Лучшие игроки */
+.players-section {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.title {
+  display: inline-block;
+  background: #ffb800;
+  color: black;
+  padding: 10px 25px;
+  border-radius: 20px;
+  margin-bottom: 30px;
+  font-weight: bold;
+}
+
+.players-cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.card {
+  background: #1c1c1c;
+  border-radius: 10px;
+  overflow: hidden;
+  width: 200px;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+.card img {
+  width: 100%;
+  display: block;
+}
+
+.card p {
+  padding: 10px;
+  background: #000;
+  font-weight: bold;
+  color: #ffde59;
+}
+
+/* Информация */
+.info {
+  padding: 40px;
+  text-align: center;
+}
+
+.info-content {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.info-block {
+  background: #1c1c1c;
+  padding: 15px;
+  border-radius: 10px;
+  width: 300px;
+}
+
+.info-block img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.info-block p {
+  margin: 15px 0;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.read-btn {
+  background: #ffb800;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+footer {
+  background: #ffb800;
+  text-align: center;
+  padding: 15px;
+  font-weight: bold;
+  color: black;
+}
